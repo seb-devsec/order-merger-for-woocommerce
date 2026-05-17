@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Order Merger for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-17 15:49+0000\n"
+"PO-Revision-Date: 2026-05-17 16:03+0000\n"
+"Last-Translator: admin\n"
+"Language-Team: Polski\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10 >= 2 && n%10<=4 "
+"&&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.4; wp-6.9.4; php-8.3.1\n"
+"X-Domain: omfw"
+
+#: includes/admin/class-omw-admin-settings.php:133
+msgid "Activate automatic scanning and linking mechanisms."
+msgstr "Aktywuj automatyczne mechanizmy skanowania i łączenia."
+
+#: includes/admin/class-omw-admin-settings.php:142
+msgid "Automatic (Force merge if addresses match)"
+msgstr ""
+"Automatycznie (wymuszone scalenie przy zgodnych adresach)\n"
+"\n"
+
+#. Description of the plugin
+msgid ""
+"Automatically or semi-automatically merges consecutive processing orders "
+"from the same customer to optimize shipping costs and logistics."
+msgstr ""
+"Automatycznie lub półautomatycznie łączy kolejne zamówienia w trakcie "
+"realizacji od tego samego klienta, aby zoptymalizować koszty wysyłki i "
+"logistykę."
+
+#: includes/admin/class-omw-admin-settings.php:96
+msgid "Checkout Notice Text"
+msgstr "Tekst powiadomienia przy kasie"
+
+#: includes/admin/class-omw-admin-settings.php:122
+msgid ""
+"Configure how the system behaves when consecutive orders are detected from "
+"the same customer."
+msgstr ""
+"Skonfiguruj sposób działania systemu, gdy wykryte zostaną kolejne zamówienia "
+"od tego samego klienta."
+
+#: includes/admin/class-omw-admin-settings.php:57
+msgid "Core Merger Configurations"
+msgstr "Podstawowe ustawienia scalania"
+
+#: includes/admin/class-omw-admin-settings.php:172
+msgid ""
+"Custom notification text for semi-automatic mode. Use {order_id} placeholder."
+msgstr ""
+"Niestandardowy tekst powiadomienia dla trybu półautomatycznego. Użyj "
+"placeholdera {order_id}."
+
+#: includes/admin/class-omw-admin-settings.php:162
+msgid ""
+"Do NOT merge if the first order already has an active tracking number or "
+"integration shipment ID."
+msgstr ""
+"Nie łącz zamówień, jeśli pierwsze zamówienie ma już aktywny numer śledzenia "
+"lub identyfikator przesyłki z integracji."
+
+#: includes/admin/class-omw-admin-settings.php:64
+msgid "Enable Order Merger"
+msgstr "Włącz łączenie zamówień"
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://trifectamarketing.pl"
+msgstr ""
+
+#: includes/admin/class-omw-admin-settings.php:153
+msgid ""
+"Maximum allowance time gap (in minutes) between orders to allow combination."
+msgstr ""
+"Maksymalny dopuszczalny odstęp czasu (w minutach) między zamówieniami, aby "
+"umożliwić ich połączenie."
+
+#: includes/frontend/class-omw-checkout-handler.php:130
+msgid "Merged Delivery"
+msgstr "Połączona dostawa"
+
+#: includes/admin/class-omw-admin-settings.php:72
+msgid "Merging Mode"
+msgstr "Tryb łączenia"
+
+#: includes/class-omw-order-processor.php:102
+msgid ""
+"OMFW Notice: Merge skipped because the target order already has a generated "
+"shipping label."
+msgstr ""
+"Powiadomienie: łączenie zamówień pominięte, ponieważ docelowe zamówienie ma "
+"już wygenerowaną etykietę wysyłkową."
+
+#: includes/class-omw-order-processor.php:139
+msgid ""
+"Order #%d was successfully merged into this shipment. Items consolidated and "
+"totals recalculated."
+msgstr ""
+"Zamówienie #%d zostało pomyślnie połączone z tą przesyłką. Pozycje zostały "
+"skonsolidowane, a podsumowania przeliczone ponownie."
+
+#: includes/class-omw-order-processor.php:147
+msgid "Order automatically cancelled and merged into order #%d."
+msgstr ""
+"Zamówienie zostało automatycznie anulowane i połączone z zamówieniem #%d."
+
+#: includes/admin/class-omw-admin-settings.php:42
+msgid "Order Merger"
+msgstr "Łączenie zamówień"
+
+#. Name of the plugin
+#: includes/admin/class-omw-admin-settings.php:109
+msgid "Order Merger for WooCommerce"
+msgstr "Łączenie zamówień dla Woocommerce"
+
+#: includes/class-omw-core.php:73
+msgid "Order Merger for WooCommerce:"
+msgstr "Łączenie zamówień dla Woocommerce:"
+
+#: includes/admin/class-omw-admin-settings.php:41
+msgid "Order Merger Settings"
+msgstr "Ustawienia łączenia zamówień"
+
+#. Author of the plugin
+msgid "Sebastian Szydłowski"
+msgstr ""
+
+#: includes/admin/class-omw-admin-settings.php:143
+msgid "Semi-Automatic (Ask customer at checkout)"
+msgstr "Półautomatyczny (zapytaj klienta przy kasie)"
+
+#: includes/admin/class-omw-admin-settings.php:88
+msgid "Shipping Label Protection"
+msgstr "Ochrona etykiety wysyłkowej"
+
+#: includes/class-omw-core.php:74
+msgid "This plugin requires WooCommerce to be installed and active."
+msgstr "Ta wtyczka wymaga zainstalowanego i aktywnego WooCommerce."
+
+#: includes/admin/class-omw-admin-settings.php:80
+msgid "Time Buffer (Minutes)"
+msgstr "Odstęp czasowy w minutach"
+
+#: includes/frontend/class-omw-checkout-handler.php:78
+msgid "Yes, merge with my previous order (Shipping address will match order #"
+msgstr ""
+"Tak, połącz z moim poprzednim zamówieniem (adres wysyłki będzie zgodny z "
+"zamówieniem #"
+
+msgid "We found your recent order #{order_id}! Would you like to combine these items into that shipment and save on shipping costs?"
+msgstr "Znaleźliśmy Twoje niedawne zamówienie #{order_id}! Czy chcesz połączyć te produkty z tamtą przesyłką i zaoszczędzić na kosztach dostawy?"
